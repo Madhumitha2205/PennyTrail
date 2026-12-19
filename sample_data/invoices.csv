@@ -1,0 +1,101 @@
+external_record_id,source_type,counterparty_name,reference_number,transaction_date,due_date,amount_minor_units,currency,tax_rate_bps,department,description
+INV-2026-0001,invoice,Narmada Precision Engineering Ltd,INV-2026-0001,2026-01-19,2026-02-03,805675,INR,500,Procurement,Vendor invoice INV-2026-0001 from Narmada Precision Engineering Ltd
+INV-2026-0002,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0002,2026-03-15,2026-03-30,2429050,INR,500,Warehouse,Vendor invoice INV-2026-0002 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0003,invoice,Narmada Precision Engineering Ltd,INV-2026-0003,2026-03-10,2026-03-25,15931500,INR,1200,Procurement,Vendor invoice INV-2026-0003 from Narmada Precision Engineering Ltd
+INV-2026-0004,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0004,2026-01-25,2026-02-09,18451325,INR,500,Warehouse,Vendor invoice INV-2026-0004 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0005,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0005,2026-01-16,2026-03-02,10109500,INR,1200,Infrastructure,Vendor invoice INV-2026-0005 from Godavari Cloud Services Pvt Ltd
+INV-2026-0006,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0006,2026-03-04,2026-04-18,14206800,INR,1200,Facilities,Vendor invoice INV-2026-0006 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0007,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0007,2026-01-29,2026-02-28,18619900,INR,500,Operations,Vendor invoice INV-2026-0007 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0008,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0008,2026-02-22,2026-03-24,7436925,INR,1200,Facilities,Vendor invoice INV-2026-0008 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0009,invoice,Narmada Precision Engineering Ltd,INV-2026-0009,2026-02-08,2026-03-25,18547775,INR,1800,Procurement,Vendor invoice INV-2026-0009 from Narmada Precision Engineering Ltd
+INV-2026-0010,invoice,Deccan Logistics Solutions LLP,INV-2026-0010,2026-03-05,2026-03-20,10097100,INR,500,Fulfillment,Vendor invoice INV-2026-0010 from Deccan Logistics Solutions LLP
+INV-2026-0011,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0011,2026-02-25,2026-03-12,7168600,INR,1800,Warehouse,Vendor invoice INV-2026-0011 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0012,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0012,2026-03-04,2026-04-18,3895200,INR,1800,Infrastructure,Vendor invoice INV-2026-0012 from Godavari Cloud Services Pvt Ltd
+INV-2026-0013,invoice,Vindhya Industrial Components LLP,INV-2026-0013,2026-03-20,2026-04-04,11381150,INR,500,Manufacturing,Vendor invoice INV-2026-0013 from Vindhya Industrial Components LLP
+INV-2026-0014,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0014,2026-01-16,2026-03-02,19962300,INR,500,Marketing,Vendor invoice INV-2026-0014 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0015,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0015,2026-01-13,2026-02-27,10236425,INR,500,Operations,Vendor invoice INV-2026-0015 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0016,invoice,Deccan Logistics Solutions LLP,INV-2026-0016,2026-03-14,2026-04-13,19833800,INR,1200,Fulfillment,Vendor invoice INV-2026-0016 from Deccan Logistics Solutions LLP
+INV-2026-0017,invoice,Deccan Logistics Solutions LLP,INV-2026-0017,2026-01-05,2026-02-19,19079275,INR,500,Fulfillment,Vendor invoice INV-2026-0017 from Deccan Logistics Solutions LLP
+INV-2026-0018,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0018,2026-03-10,2026-03-25,16113700,INR,1800,Warehouse,Vendor invoice INV-2026-0018 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0019,invoice,Narmada Precision Engineering Ltd,INV-2026-0019,2026-02-15,2026-03-17,12958500,INR,500,Procurement,Vendor invoice INV-2026-0019 from Narmada Precision Engineering Ltd
+INV-2026-0020,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0020,2026-03-18,2026-04-02,24973700,INR,1800,Warehouse,Vendor invoice INV-2026-0020 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0021,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0021,2026-03-06,2026-04-20,24971050,INR,1800,Infrastructure,Vendor invoice INV-2026-0021 from Godavari Cloud Services Pvt Ltd
+INV-2026-0022,invoice,Vindhya Industrial Components LLP,INV-2026-0022,2026-03-15,2026-04-14,19948875,INR,1800,Manufacturing,Vendor invoice INV-2026-0022 from Vindhya Industrial Components LLP
+INV-2026-0023,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0023,2026-03-12,2026-03-27,11985400,INR,1200,Facilities,Vendor invoice INV-2026-0023 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0024,invoice,Deccan Logistics Solutions LLP,INV-2026-0024,2026-03-16,2026-03-31,6182350,INR,1800,Fulfillment,Vendor invoice INV-2026-0024 from Deccan Logistics Solutions LLP
+INV-2026-0025,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0025,2026-01-13,2026-02-27,23885000,INR,500,Operations,Vendor invoice INV-2026-0025 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0026,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0026,2026-03-08,2026-03-23,5766050,INR,1200,Warehouse,Vendor invoice INV-2026-0026 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0027,invoice,Narmada Precision Engineering Ltd,INV-2026-0027,2026-01-17,2026-02-16,2690975,INR,1200,Procurement,Vendor invoice INV-2026-0027 from Narmada Precision Engineering Ltd
+INV-2026-0028,invoice,Vindhya Industrial Components LLP,INV-2026-0028,2026-01-11,2026-02-10,17801875,INR,1800,Manufacturing,Vendor invoice INV-2026-0028 from Vindhya Industrial Components LLP
+INV-2026-0029,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0029,2026-02-05,2026-03-07,5172400,INR,500,Infrastructure,Vendor invoice INV-2026-0029 from Godavari Cloud Services Pvt Ltd
+INV-2026-0030,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0030,2026-02-05,2026-02-20,23074100,INR,1800,Marketing,Vendor invoice INV-2026-0030 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0031,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0031,2026-01-16,2026-02-15,24434100,INR,1200,Marketing,Vendor invoice INV-2026-0031 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0032,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0032,2026-01-12,2026-02-11,4465825,INR,1200,Operations,Vendor invoice INV-2026-0032 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0033,invoice,Deccan Logistics Solutions LLP,INV-2026-0033,2026-03-17,2026-04-01,17500575,INR,1200,Fulfillment,Vendor invoice INV-2026-0033 from Deccan Logistics Solutions LLP
+INV-2026-0034,invoice,Deccan Logistics Solutions LLP,INV-2026-0034,2026-03-20,2026-04-04,19436950,INR,500,Fulfillment,Vendor invoice INV-2026-0034 from Deccan Logistics Solutions LLP
+INV-2026-0035,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0035,2026-03-13,2026-03-28,4277000,INR,1800,Infrastructure,Vendor invoice INV-2026-0035 from Godavari Cloud Services Pvt Ltd
+INV-2026-0036,invoice,Vindhya Industrial Components LLP,INV-2026-0036,2026-02-04,2026-03-21,10734700,INR,500,Manufacturing,Vendor invoice INV-2026-0036 from Vindhya Industrial Components LLP
+INV-2026-0037,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0037,2026-03-20,2026-04-04,14967050,INR,1800,Marketing,Vendor invoice INV-2026-0037 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0038,invoice,Vindhya Industrial Components LLP,INV-2026-0038,2026-02-07,2026-03-09,10525200,INR,500,Manufacturing,Vendor invoice INV-2026-0038 from Vindhya Industrial Components LLP
+INV-2026-0039,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0039,2026-03-18,2026-04-02,2770900,INR,1200,Facilities,Vendor invoice INV-2026-0039 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0040,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0040,2026-02-21,2026-04-07,7620700,INR,1800,Facilities,Vendor invoice INV-2026-0040 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0041,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0041,2026-03-16,2026-04-15,7998075,INR,500,Operations,Vendor invoice INV-2026-0041 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0042,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0042,2026-03-16,2026-04-30,4224900,INR,1200,Warehouse,Vendor invoice INV-2026-0042 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0043,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0043,2026-02-07,2026-02-22,13398925,INR,1800,Infrastructure,Vendor invoice INV-2026-0043 from Godavari Cloud Services Pvt Ltd
+INV-2026-0044,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0044,2026-01-10,2026-01-25,242900,INR,1800,Infrastructure,Vendor invoice INV-2026-0044 from Godavari Cloud Services Pvt Ltd
+INV-2026-0045,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0045,2026-02-28,2026-04-14,14853800,INR,500,Marketing,Vendor invoice INV-2026-0045 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0046,invoice,Vindhya Industrial Components LLP,INV-2026-0046,2026-02-21,2026-03-08,15420150,INR,500,Manufacturing,Vendor invoice INV-2026-0046 from Vindhya Industrial Components LLP
+INV-2026-0047,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0047,2026-01-10,2026-02-24,23714700,INR,500,Facilities,Vendor invoice INV-2026-0047 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0048,invoice,Deccan Logistics Solutions LLP,INV-2026-0048,2026-02-26,2026-03-13,16420275,INR,500,Fulfillment,Vendor invoice INV-2026-0048 from Deccan Logistics Solutions LLP
+INV-2026-0049,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0049,2026-01-27,2026-02-26,19458500,INR,500,Operations,Vendor invoice INV-2026-0049 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0050,invoice,Narmada Precision Engineering Ltd,INV-2026-0050,2026-01-09,2026-02-08,22657525,INR,1200,Procurement,Vendor invoice INV-2026-0050 from Narmada Precision Engineering Ltd
+INV-2026-0051,invoice,Narmada Precision Engineering Ltd,INV-2026-0051,2026-02-02,2026-03-04,770375,INR,1200,Procurement,Vendor invoice INV-2026-0051 from Narmada Precision Engineering Ltd
+INV-2026-0052,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0052,2026-02-18,2026-03-05,16966050,INR,500,Infrastructure,Vendor invoice INV-2026-0052 from Godavari Cloud Services Pvt Ltd
+INV-2026-0053,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0053,2026-03-20,2026-04-19,7109000,INR,1800,Infrastructure,Vendor invoice INV-2026-0053 from Godavari Cloud Services Pvt Ltd
+INV-2026-0054,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0054,2026-03-11,2026-03-26,3181525,INR,1800,Marketing,Vendor invoice INV-2026-0054 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0055,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0055,2026-03-12,2026-04-11,24413350,INR,500,Marketing,Vendor invoice INV-2026-0055 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0056,invoice,Deccan Logistics Solutions LLP,INV-2026-0056,2026-02-14,2026-03-31,17540300,INR,1200,Fulfillment,Vendor invoice INV-2026-0056 from Deccan Logistics Solutions LLP
+INV-2026-0057,invoice,Deccan Logistics Solutions LLP,INV-2026-0057,2026-02-11,2026-03-28,14683500,INR,1200,Fulfillment,Vendor invoice INV-2026-0057 from Deccan Logistics Solutions LLP
+INV-2026-0058,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0058,2026-03-18,2026-04-17,8039225,INR,500,Warehouse,Vendor invoice INV-2026-0058 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0059,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0059,2026-02-15,2026-04-01,12339325,INR,1200,Infrastructure,Vendor invoice INV-2026-0059 from Godavari Cloud Services Pvt Ltd
+INV-2026-0060,invoice,Vindhya Industrial Components LLP,INV-2026-0060,2026-01-15,2026-01-30,7589250,INR,1800,Manufacturing,Vendor invoice INV-2026-0060 from Vindhya Industrial Components LLP
+INV-2026-0061,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0061,2026-01-30,2026-03-01,4012700,INR,1800,Infrastructure,Vendor invoice INV-2026-0061 from Godavari Cloud Services Pvt Ltd
+INV-2026-0062,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0062,2026-02-27,2026-03-29,23379575,INR,1200,Marketing,Vendor invoice INV-2026-0062 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0063,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0063,2026-01-05,2026-01-20,23550500,INR,1800,Marketing,Vendor invoice INV-2026-0063 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0064,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0064,2026-01-11,2026-01-26,14762000,INR,1200,Operations,Vendor invoice INV-2026-0064 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0065,invoice,Narmada Precision Engineering Ltd,INV-2026-0065,2026-02-14,2026-03-01,19948425,INR,1800,Procurement,Vendor invoice INV-2026-0065 from Narmada Precision Engineering Ltd
+INV-2026-0066,invoice,Narmada Precision Engineering Ltd,INV-2026-0066,2026-03-03,2026-04-17,6944500,INR,500,Procurement,Vendor invoice INV-2026-0066 from Narmada Precision Engineering Ltd
+INV-2026-0067,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0067,2026-03-02,2026-04-01,2181175,INR,1200,Warehouse,Vendor invoice INV-2026-0067 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0068,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0068,2026-03-15,2026-04-14,2262200,INR,1800,Infrastructure,Vendor invoice INV-2026-0068 from Godavari Cloud Services Pvt Ltd
+INV-2026-0069,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0069,2026-02-01,2026-03-18,1833725,INR,1200,Infrastructure,Vendor invoice INV-2026-0069 from Godavari Cloud Services Pvt Ltd
+INV-2026-0070,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0070,2026-01-12,2026-02-26,5572025,INR,1200,Marketing,Vendor invoice INV-2026-0070 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0071,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0071,2026-01-05,2026-02-04,24863400,INR,1800,Facilities,Vendor invoice INV-2026-0071 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0072,invoice,Deccan Logistics Solutions LLP,INV-2026-0072,2026-03-15,2026-03-30,21118050,INR,1200,Fulfillment,Vendor invoice INV-2026-0072 from Deccan Logistics Solutions LLP
+INV-2026-0073,invoice,Deccan Logistics Solutions LLP,INV-2026-0073,2026-03-08,2026-04-22,910825,INR,500,Fulfillment,Vendor invoice INV-2026-0073 from Deccan Logistics Solutions LLP
+INV-2026-0074,invoice,Deccan Logistics Solutions LLP,INV-2026-0074,2026-03-14,2026-04-28,856925,INR,1200,Fulfillment,Vendor invoice INV-2026-0074 from Deccan Logistics Solutions LLP
+INV-2026-0075,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0075,2026-01-28,2026-02-12,1468100,INR,1200,Warehouse,Vendor invoice INV-2026-0075 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0076,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0076,2026-02-22,2026-03-24,7444325,INR,500,Infrastructure,Vendor invoice INV-2026-0076 from Godavari Cloud Services Pvt Ltd
+INV-2026-0077,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0077,2026-02-18,2026-03-05,6027875,INR,500,Infrastructure,Vendor invoice INV-2026-0077 from Godavari Cloud Services Pvt Ltd
+INV-2026-0078,invoice,Vindhya Industrial Components LLP,INV-2026-0078,2026-01-24,2026-03-10,6403300,INR,500,Manufacturing,Vendor invoice INV-2026-0078 from Vindhya Industrial Components LLP
+INV-2026-0079,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0079,2026-02-21,2026-03-23,4548450,INR,500,Facilities,Vendor invoice INV-2026-0079 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0080,invoice,Deccan Logistics Solutions LLP,INV-2026-0080,2026-02-22,2026-04-08,10548075,INR,1800,Fulfillment,Vendor invoice INV-2026-0080 from Deccan Logistics Solutions LLP
+INV-2026-0081,invoice,Narmada Precision Engineering Ltd,INV-2026-0081,2026-02-12,2026-03-14,22439975,INR,1800,Procurement,Vendor invoice INV-2026-0081 from Narmada Precision Engineering Ltd
+INV-2026-0082,invoice,Narmada Precision Engineering Ltd,INV-2026-0082,2026-01-13,2026-02-12,13413475,INR,1200,Procurement,Vendor invoice INV-2026-0082 from Narmada Precision Engineering Ltd
+INV-2026-0083,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0083,2026-03-04,2026-04-18,18691600,INR,1800,Warehouse,Vendor invoice INV-2026-0083 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0084,invoice,Vindhya Industrial Components LLP,INV-2026-0084,2026-03-07,2026-03-22,12336325,INR,500,Manufacturing,Vendor invoice INV-2026-0084 from Vindhya Industrial Components LLP
+INV-2026-0085,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0085,2026-03-05,2026-03-20,15088250,INR,1200,Infrastructure,Vendor invoice INV-2026-0085 from Godavari Cloud Services Pvt Ltd
+INV-2026-0086,invoice,Tungabhadra Print & Media Pvt Ltd,INV-2026-0086,2026-02-01,2026-03-18,9451500,INR,1800,Marketing,Vendor invoice INV-2026-0086 from Tungabhadra Print & Media Pvt Ltd
+INV-2026-0087,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0087,2026-01-29,2026-03-15,2394200,INR,500,Operations,Vendor invoice INV-2026-0087 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0088,invoice,Deccan Logistics Solutions LLP,INV-2026-0088,2026-03-08,2026-03-23,11898600,INR,1200,Fulfillment,Vendor invoice INV-2026-0088 from Deccan Logistics Solutions LLP
+INV-2026-0089,invoice,Deccan Logistics Solutions LLP,INV-2026-0089,2026-03-20,2026-05-04,9823625,INR,1800,Fulfillment,Vendor invoice INV-2026-0089 from Deccan Logistics Solutions LLP
+INV-2026-0090,invoice,Narmada Precision Engineering Ltd,INV-2026-0090,2026-03-04,2026-03-19,7251900,INR,1800,Procurement,Vendor invoice INV-2026-0090 from Narmada Precision Engineering Ltd
+INV-2026-0091,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0091,2026-01-20,2026-02-04,19624150,INR,1800,Warehouse,Vendor invoice INV-2026-0091 from Sahyadri Packaging Systems Pvt Ltd
+INV-2026-0092,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0092,2026-03-21,2026-04-05,20078350,INR,1200,Infrastructure,Vendor invoice INV-2026-0092 from Godavari Cloud Services Pvt Ltd
+INV-2026-0093,invoice,Vindhya Industrial Components LLP,INV-2026-0093,2026-01-27,2026-02-11,8073700,INR,500,Manufacturing,Vendor invoice INV-2026-0093 from Vindhya Industrial Components LLP
+INV-2026-0094,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0094,2026-01-21,2026-03-07,16871325,INR,1200,Facilities,Vendor invoice INV-2026-0094 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0095,invoice,Chambal Energy Equipment Pvt Ltd,INV-2026-0095,2026-03-02,2026-04-01,9081400,INR,500,Facilities,Vendor invoice INV-2026-0095 from Chambal Energy Equipment Pvt Ltd
+INV-2026-0096,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0096,2026-03-08,2026-03-23,2092050,INR,1800,Operations,Vendor invoice INV-2026-0096 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0097,invoice,Kaveri Office Supplies Pvt Ltd,INV-2026-0097,2026-02-05,2026-03-22,3255150,INR,1200,Operations,Vendor invoice INV-2026-0097 from Kaveri Office Supplies Pvt Ltd
+INV-2026-0098,invoice,Narmada Precision Engineering Ltd,INV-2026-0098,2026-02-12,2026-03-29,22698750,INR,1800,Procurement,Vendor invoice INV-2026-0098 from Narmada Precision Engineering Ltd
+INV-2026-0099,invoice,Godavari Cloud Services Pvt Ltd,INV-2026-0099,2026-02-01,2026-02-16,7087575,INR,500,Infrastructure,Vendor invoice INV-2026-0099 from Godavari Cloud Services Pvt Ltd
+INV-2026-0100,invoice,Sahyadri Packaging Systems Pvt Ltd,INV-2026-0100,2026-02-26,2026-03-13,11959675,INR,500,Warehouse,Vendor invoice INV-2026-0100 from Sahyadri Packaging Systems Pvt Ltd
