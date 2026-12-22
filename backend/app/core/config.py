@@ -81,6 +81,17 @@ def mask_database_url(database_url: str) -> str:
     return urlunsplit((parts.scheme, safe_netloc, parts.path, parts.query, parts.fragment))
 
 
+DEFAULT_CORS_ORIGINS = ("http://localhost:5173", "http://127.0.0.1:5173")
+
+
+def _parse_cors_origins(raw_value: str | None) -> tuple[str, ...]:
+    """Parse comma-separated CORS origins from environment configuration."""
+    if not raw_value:
+        return DEFAULT_CORS_ORIGINS
+    origins = tuple(origin.strip() for origin in raw_value.split(",") if origin.strip())
+    return origins or DEFAULT_CORS_ORIGINS
+
+
 @dataclass(frozen=True)
 class Settings:
     """Application settings loaded from environment variables."""
@@ -88,6 +99,7 @@ class Settings:
     app_env: str
     database_url: str | None
     sql_echo: bool
+    cors_origins: tuple[str, ...] = DEFAULT_CORS_ORIGINS
 
     def require_database_url(self) -> str:
         """Return a configured database URL or raise a safe, actionable error."""
@@ -120,7 +132,13 @@ def get_settings(*, load_env: bool = True) -> Settings:
 
     sql_echo = os.getenv("SQL_ECHO", "false").strip().lower() in {"1", "true", "yes"}
     app_env = os.getenv("APP_ENV", "development").strip() or "development"
-    return Settings(app_env=app_env, database_url=database_url, sql_echo=sql_echo)
+    cors_origins = _parse_cors_origins(os.getenv("CORS_ORIGINS"))
+    return Settings(
+        app_env=app_env,
+        database_url=database_url,
+        sql_echo=sql_echo,
+        cors_origins=cors_origins,
+    )
 
 
 @lru_cache(maxsize=1)

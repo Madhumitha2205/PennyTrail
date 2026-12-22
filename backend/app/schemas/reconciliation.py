@@ -6,7 +6,7 @@ import uuid
 from datetime import datetime
 from typing import Any
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 
 from app.schemas.ingestion import DuplicateSummarySchema
 
@@ -119,3 +119,36 @@ class ReconciliationResponse(BaseModel):
             duplicate_detection=DuplicateSummarySchema(**payload["duplicate_detection"]),
             matches=[ReconciliationMatchSchema(**m) for m in payload["matches"]],
         )
+
+
+class RunListItemSchema(BaseModel):
+    """Lightweight run metadata for listing and selecting reconciliation runs."""
+
+    model_config = ConfigDict(from_attributes=True)
+
+    id: uuid.UUID
+    created_at: datetime
+    completed_at: datetime | None = None
+    status: str
+    invoice_count: int | None = None
+    payment_count: int | None = None
+    bank_transaction_count: int | None = None
+    total_records: int | None = None
+    matched_count: int | None = None
+    unmatched_count: int | None = None
+    discrepancy_count: int | None = None
+    notes: str | None = None
+
+
+class ReconciliationResultsResponse(BaseModel):
+    """Paginated and filterable persisted reconciliation results for a run."""
+
+    run_id: uuid.UUID
+    status: str
+    completed_at: datetime | None = None
+    summary: ReconciliationSummarySchema
+    duplicate_detection: DuplicateSummarySchema
+    total_matches: int
+    limit: int
+    offset: int
+    matches: list[ReconciliationMatchSchema]
